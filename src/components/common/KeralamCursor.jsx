@@ -23,6 +23,14 @@ export default function KeralamCursor() {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
+    // Hide native OS cursor across desktop elements while custom turbine cursor is active
+    const styleEl = document.createElement('style');
+    styleEl.id = 'keralam-hide-native-cursor';
+    styleEl.textContent =
+      '@media (pointer: fine) { html.keralam-custom-cursor, html.keralam-custom-cursor * { cursor: none !important; } }';
+    document.head.appendChild(styleEl);
+    document.documentElement.classList.add('keralam-custom-cursor');
+
     let width = window.innerWidth;
     let height = window.innerHeight;
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -219,6 +227,8 @@ export default function KeralamCursor() {
       window.removeEventListener('mousemove', onMouseMove);
       document.removeEventListener('mouseleave', onMouseLeave);
       document.removeEventListener('mouseenter', onMouseEnter);
+      document.documentElement.classList.remove('keralam-custom-cursor');
+      if (styleEl.parentNode) styleEl.parentNode.removeChild(styleEl);
     };
   }, [isDesktop]);
 
