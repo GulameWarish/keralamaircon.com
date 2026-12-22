@@ -2,7 +2,7 @@ export const INDUSTRIES = [
   {
     slug: 'healthcare',
     name: 'Hospitals & Healthcare',
-    image: '/assets/industries/hospital-hvac.webp',
+    image: '/assets/services/hvac_clean_galvanized.webp',
     summary:
       'Hygienic HVAC, HEPA-filtered AHUs, robotic duct sanitization, and indoor air quality monitoring for patient safety.',
     requirements: [
@@ -49,7 +49,7 @@ export const INDUSTRIES = [
       'Balanced make-up air and comfortable dining room cooling',
     ],
     solutions: ['commercial-air-conditioning', 'ventilation-solutions'],
-    services: ['kitchen-exhaust-cleaning', 'normal-duct-cleaning', 'annual-maintenance-contract'],
+    services: ['kitchen-exhaust-cleaning', 'manual-duct-cleaning', 'annual-maintenance-contract'],
     benefits: [
       'Cleaner, cooler kitchen environment for chefs',
       'Reduced fire risk and audit readiness',
@@ -144,7 +144,7 @@ export const INDUSTRIES = [
       'Dust-free air ducts in central AC residences',
     ],
     solutions: ['residential-air-conditioning', 'vrf-vrv-systems', 'hvac-installation'],
-    services: ['normal-duct-cleaning', 'hvac-maintenance', 'annual-maintenance-contract'],
+    services: ['manual-duct-cleaning', 'hvac-maintenance', 'annual-maintenance-contract'],
     benefits: [
       'Clean ceiling aesthetics with zero wall clutter',
       'Lower monthly residential electricity bills',
@@ -182,7 +182,7 @@ export const INDUSTRIES = [
       'Clean banquet kitchen exhaust hoods and ducts',
     ],
     solutions: ['central-air-conditioning', 'commercial-air-conditioning', 'ventilation-solutions'],
-    services: ['ahu-cleaning', 'kitchen-exhaust-cleaning', 'normal-duct-cleaning'],
+    services: ['ahu-cleaning', 'kitchen-exhaust-cleaning', 'manual-duct-cleaning'],
     benefits: [
       'Reliable cooling during peak event hours',
       'Fresh, odour-free hall atmosphere',
@@ -201,7 +201,7 @@ export const INDUSTRIES = [
       'Scheduled maintenance during academic breaks',
     ],
     solutions: ['central-air-conditioning', 'vrf-vrv-systems', 'ventilation-solutions'],
-    services: ['indoor-air-quality-testing', 'normal-duct-cleaning', 'annual-maintenance-contract'],
+    services: ['indoor-air-quality-testing', 'manual-duct-cleaning', 'annual-maintenance-contract'],
     benefits: [
       'Better student concentration and indoor comfort',
       'Energy-efficient operation across campus blocks',

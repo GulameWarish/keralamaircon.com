@@ -129,7 +129,7 @@ export default function AboutPage() {
               {[
                 'VRF / VRV multi-zone & central air conditioning',
                 'Chiller plants, AHUs, FCUs & ventilation systems',
-                'Robotic & normal HVAC duct cleaning',
+                'Robotic & manual HVAC duct cleaning',
                 'Commercial kitchen exhaust & hood degreasing',
                 'Chilled water flushing, pipeline, AHU & DG stack cleaning',
                 'Calibrated Indoor Air Quality (IAQ) testing',

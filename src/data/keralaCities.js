@@ -91,7 +91,7 @@ export const KERALA_CITIES = [
     priorityServices: [
       'Commercial & Cassette Air Conditioning',
       'Commercial Kitchen Exhaust Cleaning',
-      'Normal & Robotic Duct Cleaning',
+      'Manual & Robotic Duct Cleaning',
       'Residential VRF & Split AC Installation',
     ],
     projectLinks: [
@@ -166,7 +166,7 @@ export const KERALA_CITIES = [
     keyAreas: ['KK Road', 'Nagampadam', 'Ettumanoor', 'Pala', 'Changanassery', 'Kanjikuzhy'],
     priorityServices: [
       'Residential Villa Concealed VRF AC',
-      'Normal HVAC Duct Cleaning',
+      'Manual HVAC Duct Cleaning',
       'Educational & Hospital IAQ Testing',
       'Preventive HVAC Maintenance',
     ],
@@ -215,7 +215,7 @@ export const KERALA_CITIES = [
     faqs: [
       {
         q: 'What industrial cleaning services are available in Kollam?',
-        a: 'We provide internal pipeline cleaning, chilled water system flushing, DG exhaust stack soot removal, and robotic/normal HVAC duct cleaning.',
+        a: 'We provide internal pipeline cleaning, chilled water system flushing, DG exhaust stack soot removal, and robotic/manual HVAC duct cleaning.',
       },
       {
         q: 'How do you protect outdoor AC units in Kollam’s coastal salt-air belt?',

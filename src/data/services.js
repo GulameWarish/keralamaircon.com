@@ -58,9 +58,9 @@ export const INDUSTRIAL_SERVICES = [
     ],
   },
   {
-    slug: 'normal-duct-cleaning',
-    title: 'Normal HVAC Duct Cleaning Services',
-    shortTitle: 'Normal Duct Cleaning',
+    slug: 'manual-duct-cleaning',
+    title: 'Manual Duct Cleaning Services',
+    shortTitle: 'Manual Duct Cleaning',
     division: 'Industrial HVAC Cleaning & Robotic Inspection',
     heroImage: '/assets/services/hvac_rotary_brush_1.webp',
     beforeAfterImage: '/assets/services/hvac_dirty_duct_debris.webp',
@@ -71,7 +71,7 @@ export const INDUSTRIAL_SERVICES = [
       '/assets/services/hvac_clean_galvanized.webp',
     ],
     overview:
-      'Comprehensive mechanical brush-and-vacuum air duct cleaning for residential, commercial, and industrial HVAC networks—removing settled dust, construction debris, and airborne contaminants.',
+      'Professional manual duct cleaning and mechanical brush-and-vacuum air duct sanitization for residential, commercial, and industrial HVAC networks—removing settled dust, construction debris, and airborne contaminants.',
     problemsSolved: [
       'Dusty air discharge from supply grilles and ceiling diffusers',
       'Post-renovation drywall dust and debris trapped inside ducts',
@@ -81,7 +81,7 @@ export const INDUSTRIAL_SERVICES = [
     methodology: [
       'Detailed visual and borescope inspection of supply, return, and fresh air ducts',
       'Sealing of diffusers and connection of negative air machines with HEPA filters',
-      'Mechanical flexible-shaft rotary brushing across branch and main ducts',
+      'Manual and flexible-shaft rotary brushing across accessible branch and main ducts',
       'Grille, diffuser, and plenum box washing and sanitization',
       'Final airflow and cleanliness verification',
     ],
@@ -98,16 +98,20 @@ export const INDUSTRIAL_SERVICES = [
     ],
     faqs: [
       {
-        q: 'When should we choose Normal Duct Cleaning vs Robotic Duct Cleaning?',
-        a: 'Normal brush-and-vacuum cleaning is ideal for shorter residential or commercial branch ducts with easy access, while robotic cleaning is recommended for large, long-span commercial/hospital ducting requiring CCTV documentation.',
+        q: 'When should we choose Manual Duct Cleaning vs Robotic Duct Cleaning?',
+        a: 'Manual brush-and-vacuum duct cleaning is ideal for accessible residential, villa, or smaller commercial branch ducts, while robotic cleaning is recommended for large, long-span commercial and hospital ducting requiring CCTV crawler documentation.',
+      },
+      {
+        q: 'Does manual duct cleaning create dust inside rooms?',
+        a: 'No. We seal supply and return openings and connect a negative-pressure HEPA vacuum unit before brushing, ensuring dislodged dust is captured directly into containment.',
       },
     ],
     seoKeywords: [
+      'Manual Duct Cleaning',
+      'Manual HVAC Duct Cleaning',
       'Duct Cleaning Services',
-      'HVAC Duct Cleaning',
-      'Air Duct Cleaning',
+      'Air Duct Cleaning Kerala',
       'Commercial Duct Cleaning',
-      'Industrial Duct Cleaning',
       'Residential Duct Cleaning',
     ],
   },

@@ -1,5 +1,5 @@
 import { Suspense, lazy } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from '@/components/layout/Layout';
 import ScrollToTop from '@/components/common/ScrollToTop';
 
@@ -50,6 +50,7 @@ export default function App() {
             <Route path="/products/:slug" element={<ProductDetailPage />} />
 
             <Route path="/services" element={<ServicesListPage />} />
+            <Route path="/services/normal-duct-cleaning" element={<Navigate to="/services/manual-duct-cleaning/" replace />} />
             <Route path="/services/:slug" element={<ServiceDetailPage />} />
 
             <Route path="/industries" element={<IndustriesListPage />} />

@@ -25,7 +25,7 @@ const CORE_SERVICES = [
   { title: 'HVAC Installation', path: '/hvac-solutions/hvac-installation/', desc: 'Precision piping, ducting, pressure testing, and commissioning.' },
   { title: 'HVAC Maintenance', path: '/hvac-solutions/hvac-maintenance/', desc: 'Diagnostic repair, PCB troubleshooting, and preventive AMC.' },
   { title: 'Robotic Duct Cleaning', path: '/services/robotic-duct-cleaning/', desc: 'CCTV-guided crawler inspection and HEPA rotary duct cleaning.' },
-  { title: 'Normal Duct Cleaning', path: '/services/normal-duct-cleaning/', desc: 'Mechanical brush-and-vacuum duct cleaning for homes and offices.' },
+  { title: 'Manual Duct Cleaning', path: '/services/manual-duct-cleaning/', desc: 'Mechanical brush-and-vacuum duct cleaning for homes and offices.' },
   { title: 'Kitchen Exhaust Cleaning', path: '/services/kitchen-exhaust-cleaning/', desc: 'Hood, plenum, riser, and exhaust fan degreasing for fire safety.' },
   { title: 'Pipeline Cleaning', path: '/services/pipeline-cleaning/', desc: 'Internal CCTV inspection and high-pressure pipeline descaling.' },
   { title: 'Chilled Water System Cleaning', path: '/services/chilled-water-system-cleaning/', desc: 'Closed-loop flushing, sludge removal, and condenser brushing.' },

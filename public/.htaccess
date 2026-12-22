@@ -12,6 +12,9 @@ ErrorDocument 404 /404.html
   # Redirect /index.html to / (301 Permanent) without looping internal subrequests
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ https://keralamaircon.com/ [R=301,L]
+
+  # Redirect legacy /services/normal-duct-cleaning/ to /services/manual-duct-cleaning/
+  RewriteRule ^services/normal-duct-cleaning/?$ https://keralamaircon.com/services/manual-duct-cleaning/ [R=301,L,NC]
 </IfModule>
 
 <IfModule mod_expires.c>

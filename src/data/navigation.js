@@ -45,7 +45,7 @@ export const MAIN_NAVIGATION = [
       { label: 'Annual Maintenance Contracts', path: '/services/annual-maintenance-contract/' },
       { label: 'Robotic Duct Inspection', path: '/services/robotic-duct-cleaning/' },
       { label: 'Robotic Duct Cleaning', path: '/services/robotic-duct-cleaning/' },
-      { label: 'Normal Duct Cleaning', path: '/services/normal-duct-cleaning/' },
+      { label: 'Manual Duct Cleaning', path: '/services/manual-duct-cleaning/' },
       { label: 'Commercial Kitchen Exhaust Cleaning', path: '/services/kitchen-exhaust-cleaning/' },
       { label: 'Pipeline Cleaning', path: '/services/pipeline-cleaning/' },
       { label: 'Chilled Water System Cleaning', path: '/services/chilled-water-system-cleaning/' },

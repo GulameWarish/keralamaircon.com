@@ -105,7 +105,7 @@ export default function Footer() {
             <h3 className="text-sm font-bold uppercase tracking-wider text-white">Industrial Services</h3>
             <ul className="mt-4 space-y-2 text-sm text-slate-300">
               <li><Link to="/services/robotic-duct-cleaning/" className="hover:text-brand-sky">Robotic Duct Cleaning</Link></li>
-              <li><Link to="/services/normal-duct-cleaning/" className="hover:text-brand-sky">Normal Duct Cleaning</Link></li>
+              <li><Link to="/services/manual-duct-cleaning/" className="hover:text-brand-sky">Manual Duct Cleaning</Link></li>
               <li><Link to="/services/kitchen-exhaust-cleaning/" className="hover:text-brand-sky">Kitchen Exhaust Cleaning</Link></li>
               <li><Link to="/services/pipeline-cleaning/" className="hover:text-brand-sky">Pipeline Cleaning</Link></li>
               <li><Link to="/services/chilled-water-system-cleaning/" className="hover:text-brand-sky">Chilled Water Cleaning</Link></li>

@@ -13,7 +13,7 @@ const SERVICE_OPTIONS = [
   'HVAC Installation & Commissioning',
   'HVAC Repair & Maintenance / AMC',
   'Robotic Duct Inspection & Cleaning',
-  'Normal HVAC Duct Cleaning',
+  'Manual Duct Cleaning',
   'Commercial Kitchen Exhaust Cleaning',
   'Pipeline Cleaning',
   'Chilled Water System Cleaning',
