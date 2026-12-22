@@ -1,7 +1,9 @@
-import { Suspense, lazy } from 'react';
+import { Suspense, lazy, useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from '@/components/layout/Layout';
 import ScrollToTop from '@/components/common/ScrollToTop';
+
+const KeralamCursor = lazy(() => import('./components/common/KeralamCursor'));
 
 const HomePage = lazy(() => import('@/pages/Home/HomePage'));
 const AboutPage = lazy(() => import('@/pages/About/AboutPage'));
@@ -33,9 +35,22 @@ function PageLoader() {
 }
 
 export default function App() {
+  const [enableDesktopCursor, setEnableDesktopCursor] = useState(false);
+
+  useEffect(() => {
+    if (typeof window !== 'undefined' && !window.matchMedia('(pointer: coarse)').matches) {
+      setEnableDesktopCursor(true);
+    }
+  }, []);
+
   return (
     <BrowserRouter>
       <ScrollToTop />
+      {enableDesktopCursor && (
+        <Suspense fallback={null}>
+          <KeralamCursor />
+        </Suspense>
+      )}
       <Suspense fallback={<PageLoader />}>
         <Routes>
           <Route element={<Layout />}>
