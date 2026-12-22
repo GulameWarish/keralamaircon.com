@@ -5,17 +5,26 @@ npm-debug.log*
 
 # Dependencies
 node_modules/
+client/node_modules/
+server/node_modules/
 
 # Build output
 dist/
 dist-ssr/
 .ssr-tmp/
+client/dist/
+client/dist-ssr/
+client/.ssr-tmp/
 *.zip
 
 # Environment variables
 .env
 .env.local
 .env.*.local
+client/.env
+client/.env.local
+client/.env.*.local
+server/.env
 
 # Editor directories
 .vscode/*
